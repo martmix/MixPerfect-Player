@@ -1,18 +1,19 @@
-﻿;**************************************************************************************************
+;**************************************************************************************************
 ;* MixPerfect Player for Linux (64 bit / GTK) and Windows (64 bit). (c) 2024-2026, Martin Verlaan *
 ;* Programmed with PureBasic 6.10 - 6.21. (c) Fantaisie Software                                  *
 ;* Using the BASS audio library. (c) Un4seen Developments Ltd.                                    *
 ;*                                                                                                *
 ;* Enable these compiler options:                                                                 *
 ;* - create threadsafe executable                                                                 *
-;* - create temporary executable in source directory   
+;* - create temporary executable in source directory         
 ;* - optional: enable Wayland support (for Linux)
 ;**************************************************************************************************
 
 ;****** New in this version (v7.0): ******
+;Wayland support for Linux
 ;The hidden startup window has been removed. The main window now opens directly
-;Only one instance can run at a time (Linux only)
-;Added include and exclude fields in the Settings Filter section.
+;Only one instance can run at a time  
+;Added include and exclude fields in the Settings filter section.
 ;Added drag and drop of a Discogs image to the add/edit-record window.
 ;Improved waveform zooming in the add/edit-record window.
 ;Added dropdown boxes for Title and Cat.no field in the add/edit-record window.
@@ -741,6 +742,7 @@ Declare.s SleeveFullPath(RelativePath.s)
 Declare.s StoreSleeve(Filename.s)
 Declare.i ApplySleeveFile(Filename.s)
 Declare.i SleeveDragSetup()
+Declare.i HandleSleeveDrop()
 Declare.i GenreString(EventType)
 Declare.i ArtistString(EventType)
 Declare.i TitleString(EventType)
@@ -6550,12 +6552,9 @@ CompilerIf #PB_Compiler_OS = #PB_OS_Linux
 CompilerEndIf
 
 CompilerIf #PB_Compiler_OS = #PB_OS_Windows
-  ;Op Windows heeft PureBasic drag & drop zelf.
+  ;Op Windows heeft PureBasic drag & drop zelf: bestanden, tekst en beelden.
   Procedure SleeveGadgetDrop()
-    If EventDropType() = #PB_Drop_Files And EventDropFiles() > 0
-      PushUndoState()
-      ApplySleeveFile(EventDropFile(0))
-    EndIf
+    HandleSleeveDrop()
   EndProcedure
 CompilerEndIf
 
@@ -6637,7 +6636,7 @@ Procedure.i SleeveDragSetup()
     FreeMemory(*Targets)
   CompilerElse
     If IsGadget(GadgetNumber\SleeveDatabase)
-      EnableGadgetDrop(GadgetNumber\SleeveDatabase, #PB_Drop_Files, #PB_Drag_Copy)
+      EnableGadgetDrop(GadgetNumber\SleeveDatabase, #PB_Drop_Files | #PB_Drop_Text | #PB_Drop_Image, #PB_Drag_Copy)
       BindEvent(#PB_Event_GadgetDrop, @SleeveGadgetDrop(), #WindowDatabaseAddRecord)
     EndIf
   CompilerEndIf
@@ -6735,14 +6734,19 @@ Procedure.s SleeveTypeExtension(Type.i)
 EndProcedure
 
 ;Een gesleepte afbeelding verwerken: bestand overnemen, of de link ophalen.
+;Werkt op Linux (via GTK) en op Windows (drag & drop van PureBasic zelf).
 Procedure.i HandleSleeveDrop()
+  Protected *Uris, *Uri, *Local, *ImageData
+  Protected.i Size, File, Type, i = 2, DropImage
+  Protected.s Path, Url, Target, Name, Extension, Text
+  Protected.b Temporary = #False, Result = #False
+  
+  If Not IsWindow(#WindowDatabaseAddRecord)
+    ProcedureReturn #False
+  EndIf
+  
   CompilerIf #PB_Compiler_OS = #PB_OS_Linux
-    Protected *Uris, *Uri, *Local, *ImageData
-    Protected.i Size, File, Type, i = 2
-    Protected.s Path, Url, Target, Name, Extension, Text
-    Protected.b Temporary = #False, Result = #False
-    
-    If Not SleeveDroppedSelection Or Not IsWindow(#WindowDatabaseAddRecord)
+    If Not SleeveDroppedSelection
       ProcedureReturn #False
     EndIf
     
@@ -6796,71 +6800,104 @@ Procedure.i HandleSleeveDrop()
         EndIf
       EndIf
     EndIf
-    
-    If Url <> ""
-      Path = GetTemporaryDirectory() + "mixperfect-sleeve-download"
-      File = RunProgram("curl", "-L -s -S --max-time 60 -o " + Chr(34) + Path + Chr(34) + " " + Chr(34) + Url + Chr(34), "", #PB_Program_Open | #PB_Program_Hide)
-      If File
-        WaitProgram(File)
-        CloseProgram(File)
-      EndIf
-      
-      If FileSize(Path) > 0
-        Temporary = #True
-      Else
-        DeleteFile(Path)
-        Path = ""
-      EndIf
-    EndIf
-    
-    If Path <> "" And FileSize(Path) > 0
-      ;Een audiobestand of een webpagina die je per ongeluk laat vallen, mag
-      ;geen sleeve worden.
-      Type = SleeveType(Path)
-      
-      If Type <> #SleeveJpeg And Type <> #SleevePng And Type <> #SleeveBmp And Type <> #SleeveWebp And Type <> #SleeveAvif
-        MessageRequester("Sleeve", "This is not an image file:" + Chr(13) + Chr(13) + 
-                                   Path, #PB_MessageRequester_Warning)
-      Else
-        If Temporary
-          ;Een eigen bestand krijgt de naam van dit record; een bestand van de
-          ;schijf houdt zijn eigen naam.
-          Name = SleeveDropBaseName()
-          Extension = SleeveTypeExtension(Type)
-          Target = GetPathPart(Path) + Name + Extension
-          
-          While FileSize(Target) <> -1
-            Target = GetPathPart(Path) + Name + " (" + Str(i) + ")" + Extension
-            i + 1
-          Wend
-          
-          If RenameFile(Path, Target)
-            Path = Target
-          EndIf
+  CompilerElse
+    ;Op Windows geeft PureBasic het gesleepte gegeven zelf door.
+    Select EventDropType()
+      Case #PB_Drop_Files
+        If EventDropFiles() > 0
+          Path = EventDropFile(0)
         EndIf
+      Case #PB_Drop_Image
+        ;De browser stuurt de afbeelding zelf mee.
+        DropImage = EventDropImage(#PB_Any)
+        If DropImage
+          Path = GetTemporaryDirectory() + "mixperfect-sleeve-drop.png"
+          If SaveImage(DropImage, Path, #PB_ImagePlugin_PNG)
+            Temporary = #True
+          EndIf
+          FreeImage(DropImage)
+        EndIf
+      Case #PB_Drop_Text
+        ;Sommige browsers geven alleen tekst: een pad of een link.
+        Text = ReplaceString(EventDropText(), Chr(13), "")
+        Text = Trim(ReplaceString(Text, Chr(10), ""))
         
-        PushUndoState()
-        Result = ApplySleeveFile(Path)
+        If Left(LCase(Text), 7) = "file://"
+          ;file:///C:/map/plaatje.jpg wordt C:\map\plaatje.jpg
+          Text = URLDecoder(Mid(Text, 8))
+          If Left(Text, 1) = "/"
+            Text = Mid(Text, 2)
+          EndIf
+          Path = ReplaceString(Text, "/", Chr(92))
+        ElseIf Left(LCase(Text), 4) = "http"
+          Url = Text
+        ElseIf Text <> ""
+          Path = Text
+        EndIf
+    EndSelect
+  CompilerEndIf
+  
+  ;Een link in plaats van een bestand: zelf ophalen. ReceiveHTTPFile doet dat
+  ;op Linux en Windows, dus er is geen los curl-programma meer nodig.
+  If Url <> ""
+    Path = GetTemporaryDirectory() + "mixperfect-sleeve-download"
+    DeleteFile(Path)
+    
+    If ReceiveHTTPFile(Url, Path) > 0 And FileSize(Path) > 0
+      Temporary = #True
+    Else
+      DeleteFile(Path)
+      Path = ""
+    EndIf
+  EndIf
+  
+  If Path <> "" And FileSize(Path) > 0
+    ;Een audiobestand of een webpagina die je per ongeluk laat vallen, mag
+    ;geen sleeve worden.
+    Type = SleeveType(Path)
+    
+    If Type <> #SleeveJpeg And Type <> #SleevePng And Type <> #SleeveBmp And Type <> #SleeveWebp And Type <> #SleeveAvif
+      MessageRequester("Sleeve", "This is not an image file:" + Chr(13) + Chr(13) + 
+                                 Path, #PB_MessageRequester_Warning)
+    Else
+      If Temporary
+        ;Een eigen bestand krijgt de naam van dit record; een bestand van de
+        ;schijf houdt zijn eigen naam.
+        Name = SleeveDropBaseName()
+        Extension = SleeveTypeExtension(Type)
+        Target = GetPathPart(Path) + Name + Extension
+        
+        While FileSize(Target) <> -1
+          Target = GetPathPart(Path) + Name + " (" + Str(i) + ")" + Extension
+          i + 1
+        Wend
+        
+        If RenameFile(Path, Target)
+          Path = Target
+        EndIf
       EndIf
       
-      If Temporary
-        DeleteFile(Path)
-      EndIf
-    ElseIf Url <> ""
-      MessageRequester("Sleeve", "This image could not be downloaded:" + Chr(13) + Chr(13) + 
-                                 Url + Chr(13) + Chr(13) + 
-                                 "Check your internet connection, or save the image and choose it with the open button.", #PB_MessageRequester_Warning)
+      PushUndoState()
+      Result = ApplySleeveFile(Path)
     EndIf
     
+    If Temporary
+      DeleteFile(Path)
+    EndIf
+  ElseIf Url <> ""
+    MessageRequester("Sleeve", "This image could not be downloaded:" + Chr(13) + Chr(13) + 
+                               Url + Chr(13) + Chr(13) + 
+                               "Check your internet connection, or save the image and choose it with the open button.", #PB_MessageRequester_Warning)
+  EndIf
+  
+  CompilerIf #PB_Compiler_OS = #PB_OS_Linux
     If SleeveDroppedSelection
       gtk_selection_data_free(SleeveDroppedSelection)
       SleeveDroppedSelection = 0
     EndIf
-    
-    ProcedureReturn Result
-  CompilerElse
-    ProcedureReturn #False
   CompilerEndIf
+  
+  ProcedureReturn Result
 EndProcedure
 
 Procedure ButtonSleeveString()
@@ -13675,6 +13712,15 @@ CompilerIf #PB_Compiler_OS = #PB_OS_Linux
   EndImport
 CompilerEndIf
 
+CompilerIf #PB_Compiler_OS = #PB_OS_Windows
+  ;Windows kent geen /proc. Daar houdt een genoemd mutex bij of het programma
+  ;al draait. Windows maakt het mutex en ruimt het op als het programma
+  ;stopt, ook na een crash.
+  #SingleInstanceExists = 183     ;ERROR_ALREADY_EXISTS
+  Global SingleInstanceMutexName.s = "MixPerfectPlayer.SingleInstance"
+  Global SingleInstanceMutex.i = 0
+CompilerEndIf
+
 Global SingleInstanceLock.s
 
 Procedure.i SingleInstanceStart()
@@ -13716,16 +13762,37 @@ Procedure.i SingleInstanceStart()
     
     ProcedureReturn #True
   CompilerElse
+    ;Windows: een genoemd mutex. Bestaat het mutex al, dan draait het programma
+    ;al en geeft Windows de fout 183 terug.
+    SingleInstanceMutex = CreateMutex_(0, 0, @SingleInstanceMutexName)
+    
+    If SingleInstanceMutex = 0
+      ProcedureReturn #True          ;geen mutex gekregen: gewoon starten
+    EndIf
+    
+    If GetLastError_() = #SingleInstanceExists
+      CloseHandle_(SingleInstanceMutex)
+      SingleInstanceMutex = 0
+      ProcedureReturn #False
+    EndIf
+    
     ProcedureReturn #True
   CompilerEndIf
 EndProcedure
 
 Procedure SingleInstanceStop()
-  If SingleInstanceLock <> ""
-    DeleteFile(SingleInstanceLock + "/pid")
-    DeleteDirectory(SingleInstanceLock, "")
-    SingleInstanceLock = ""
-  EndIf
+  CompilerIf #PB_Compiler_OS = #PB_OS_Linux
+    If SingleInstanceLock <> ""
+      DeleteFile(SingleInstanceLock + "/pid")
+      DeleteDirectory(SingleInstanceLock, "")
+      SingleInstanceLock = ""
+    EndIf
+  CompilerElse
+    If SingleInstanceMutex
+      CloseHandle_(SingleInstanceMutex)
+      SingleInstanceMutex = 0
+    EndIf
+  CompilerEndIf
 EndProcedure
 
 Procedure ExitProgram(Restart.b = #False)
@@ -14951,17 +15018,3 @@ DataSection
   Data.s "ALT + A - replace the selected song with random alternative song (useful if the transition from the song to another song does not sound harmonious)." + Chr(13) + Chr(13)      
   Data.s ""  
 EndDataSection
-; IDE Options = PureBasic 6.21 (Linux - x64)
-; CursorPosition = 16
-; Folding = ---------------------------------------------------------------
-; Optimizer
-; EnableAsm
-; EnableThread
-; EnableXP
-; EnableWayland
-; DPIAware
-; Executable = mixperfect
-; DisableDebugger
-; CommandLine = youtube
-; CompileSourceDirectory
-; Compiler = PureBasic 6.21 (Linux - x64)
