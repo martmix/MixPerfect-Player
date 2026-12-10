@@ -5,11 +5,11 @@
 ;*                                                                                                *
 ;* Enable these compiler options:                                                                 *
 ;* - create threadsafe executable                                                                 *
-;* - create temporary executable in source directory                                              *
+;* - create temporary executable in source directory   
+;* - optional: enable Wayland support (for Linux)
 ;**************************************************************************************************
 
 ;****** New in this version (v7.0): ******
-;Wayland support for Linux
 ;The hidden startup window has been removed. The main window now opens directly
 ;Only one instance can run at a time (Linux only)
 ;Added include and exclude fields in the Settings Filter section.
