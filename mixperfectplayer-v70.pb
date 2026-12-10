@@ -15,6 +15,7 @@
 ;Added include and exclude fields in the Settings Filter section.
 ;Added drag and drop of a Discogs image to the add/edit-record window.
 ;Improved waveform zooming in the add/edit-record window.
+;Added dropdown boxes for Title and Cat.no field in the add/edit-record window.
 ;The Beat Sync Test window now displays hundredths of a second for intro and break lengths.
 ;Fixed a bug in the Beat Sync Test window: playback no longer goes out of sync when a prestart marker is present.
 ;Added Playtime Short and Playtime Long to the add/edit-record window.
@@ -22,6 +23,7 @@
 ;Added an Undo button to the Add Database Song window.
 ;Intro, break and skip markers now display their duration.
 ;Added BPM, Playtime Short and Playtime Long columns to the Database tab.
+;Loading sleeves from Music subfolder is supported.
  
 
 EnableExplicit
