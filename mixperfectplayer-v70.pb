@@ -14,6 +14,7 @@
 ;Only one instance can run at a time  
 ;Added include and exclude fields in the Settings filter section.
 ;Added drag and drop of a Discogs image to the add/edit-record window.
+;Increased font size of song information fields in add/edit-record window.
 ;Improved waveform zooming in the add/edit-record window.
 ;Added dropdown boxes for Title and Cat.no field in the add/edit-record window.
 ;The Beat Sync Test window now displays hundredths of a second for intro and break lengths.
