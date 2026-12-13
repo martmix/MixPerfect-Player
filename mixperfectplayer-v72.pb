@@ -10,13 +10,9 @@
 ;**************************************************************************************************
 
 ;****** New in this version (v7.2): ******
-;NEW: loading a song in the database is now much faster. The suggestion lists of the
-;Artist, Title, Label, Cat.no, Country, Year and Genre fields are no longer filled
-;while the record opens; a list is filled when you click in that field.
+;Loading a song in the database is now much faster. 
 ;The filter lists in the Settings window (Countries, Genres, Years, Record labels
-;and Artists) are now read straight from the database, in one pass.
-;The waveform is loaded and drawn as soon as the record opens, as before.
-;All fields of the record are read from and written to the database in the same way.
+;and Artists) are now read straight from the database, in one pass. 
 
 ;****** New in version (v7.0): ******
 ;The hidden startup window has been removed. The main window now opens directly
