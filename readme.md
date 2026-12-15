@@ -13,7 +13,7 @@ Mix your tracks with precision using manually set markers, beat matching and fle
 [![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-00b894)](https://github.com/martmix/MixPerfect-Player/blob/main/LICENSE)
 [![Made with PureBasic](https://img.shields.io/badge/made%20with-PureBasic-f39c12)](https://www.purebasic.com/)
 
-[**⬇ Download**](https://github.com/martmix/MixPerfect-Player/releases/latest) · [**📖 Documentation**](https://mixperfectplayer.nl/documentation.html) · [**▶ Demo videos**](https://www.youtube.com/@mixperfectplayer) · [**🌐 Website**](https://mixperfectplayer.nl) · [**📻 MixPerfect Radio**](https://mixperfectradio.nl/)
+[**⬇ Download**](https://github.com/martmix/MixPerfect-Player/releases/latest) · [**📖 Documentation**](https://mixperfectplayer.nl/documentation.html) · [**▶ Demo videos**](https://www.youtube.com/@mixperfectplayer) · [**📻 MixPerfect Radio**](https://mixperfectradio.nl/)
 
 <img src="assets/screenshots/mixperfect-player.png" alt="MixPerfect Player screenshot" width="860">
 
@@ -214,7 +214,7 @@ See the full license in [LICENSE](https://github.com/martmix/MixPerfect-Player/b
 
 <div align="center">
 
-**Website:** [mixperfectplayer.nl](https://mixperfectplayer.nl) · **Bugs & ideas:** [GitHub Issues](https://github.com/martmix/MixPerfect-Player/issues)
+**Bugs & ideas:** [GitHub Issues](https://github.com/martmix/MixPerfect-Player/issues)
 
 Made with ♥ for DJs and music lovers.
 
