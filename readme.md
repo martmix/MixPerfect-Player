@@ -98,7 +98,7 @@ Open MixPerfect Player and go to the **Upgrade** panel. If a new version is avai
 
 ## 📖 Documentation & quick reference
 
-Full step-by-step instructions are built into the app (**Help panel**) and available online: **[mixperfectplayer.nl/documentation.html](https://mixperfectplayer.nl/documentation.html)**
+Full step-by-step instructions are built into the app (**Help panel**)
 
 <img src="https://github.com/martmix/MixPerfect-Player/blob/main/assets/sreenshots/database-add-song.png" alt="Editing a song in the MixPerfect Player database" width="860">
 
