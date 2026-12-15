@@ -15,7 +15,7 @@ Mix your tracks with precision using manually set markers, beat matching and fle
 
 [**⬇ Download**](https://github.com/martmix/MixPerfect-Player/releases/latest) · [**📖 Documentation**](https://mixperfectplayer.nl/documentation.html) · [**▶ Demo videos**](https://www.youtube.com/@mixperfectplayer) · [**📻 MixPerfect Radio**](https://mixperfectradio.nl/)
 
-<img src="https://github.com/martmix/MixPerfect-Player/blob/main/assets/sreenshots/mixperfect-player7.webp" alt="MixPerfect Player screenshot" width="860">
+<img src="https://github.com/martmix/MixPerfect-Player/blob/main/assets/sreenshots/mixperfectplayer7.webp" alt="MixPerfect Player screenshot" width="920">
 
 </div>
 
