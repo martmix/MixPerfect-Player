@@ -1,117 +1,221 @@
+<div align="center">
+
+<img src="assets/app-icon.png" alt="MixPerfect Player icon" width="96" height="96">
+
 # MixPerfect Player
 
-MixPerfect Player is a **free semi-automatic DJ Player** for Windows and Linux that precisely mixes your tracks using manually set **markers**, **beatmatching**, and flexible transition rules — while giving you full creative control. Ideal for background music, parties, and web radio.
+**Free semi-automatic DJ player for Windows & Linux**
 
-<img src="https://mixperfectplayer.nl/v4-mixperfect-player.png" alt="MixPerfect Player screenshot" width="920" height="694">
+Mix your tracks with precision using manually set markers, beat matching and flexible transition rules — while you keep full creative control.
 
-## Key Features
+[![Latest release](https://img.shields.io/github/v/release/martmix/MixPerfect-Player?label=latest%20release&color=6c5ce7)](https://github.com/martmix/MixPerfect-Player/releases/latest)
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-2d3436)](#-download)
+[![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-00b894)](https://github.com/martmix/MixPerfect-Player/blob/main/LICENSE)
+[![Made with PureBasic](https://img.shields.io/badge/made%20with-PureBasic-f39c12)](https://www.purebasic.com/)
 
-* **Precise Transitions:** Manual markers combined with a smart engine ensure smooth mixes without major pitch shifts.
-* **Mix Marker Database:** Intro, break, and loop markers for accurate mix points every time.
-* **Beatmatching & Filters:** Optional gain control and beat filters to prevent clashing elements.
-* **Flexible Playlists:** Filter by BPM, genre, artist, label, year, country, and use infinite mode for continuous playback.
+[**⬇ Download**](https://github.com/martmix/MixPerfect-Player/releases/latest) · [**📖 Documentation**](https://mixperfectplayer.nl/documentation.html) · [**▶ Demo videos**](https://www.youtube.com/@mixperfectplayer) · [**🌐 Website**](https://mixperfectplayer.nl) · [**📻 MixPerfect Radio**](https://mixperfectradio.nl/)
 
----
+<img src="assets/screenshots/mixperfect-player.png" alt="MixPerfect Player screenshot" width="860">
 
-## Get Started in 4 Steps
-
-1.  Install and open MixPerfect Player.
-2.  Set your music folder in **Settings** and import your files.
-3.  Add **mix markers** in the Database (intro, break, and others).
-4.  Create a playlist and press **Play** to enjoy seamless mixes.
+</div>
 
 ---
 
-## Core Features
+## ✨ Why MixPerfect Player?
 
-### Transitions:
-* Beatmatching with minimal pitch artifacts.
-* Include or exclude beats, basslines, vocals, and melodies in transitions.
-* Intro & break markers (32-beat default), loops, and beat-correction markers for older recordings.
+Manual markers + smart engine = precise transitions that respect the musical structure. The app mixes tracks without large pitch shifts and gives you fine-grained control to shape every transition. Ideal for background music, parties and web radio.
 
-### Playlists & Library:
-* Random playlists, custom playlists, and infinite mode (perfect for web radio).
-* Up to 999 tracks per playlist; save or export playlists and mixes to audio files.
-* The Files panel shows BPM per track for smooth tempo progressions.
-
-### Workflow:
-* Built-in documentation and keyboard shortcuts for fast editing.
-* Automatic update checker and simple upgrade workflow.
-* Focus on precise mixing with a user-friendly interface and flexible playlist management.
+- 🎯 **Accurate mix points** — a database of manually set mix markers for every track.
+- 🔁 **Loops and skip markers** — create short, concise mixes and custom song lengths.
+- 🎚️ **Beat matching** — optional gain control and beat filters to avoid clashing elements.
+- 📋 **Flexible playlist rules** — filter by BPM, genre, label, artist, year or country.
+- ♾️ **Infinite mode** — continuous playback, great for web radio.
 
 ---
 
-<img src="https://mixperfectradio.nl/mixperfect-radio-logo-transparant.png" alt="MixPerfect Radio" width="300" height="210">
+## 🚀 Get started in 4 steps
 
-[MixPerfect Radio](https://mixperfectradio.nl/) mixes 24/7 Italo Disco, Euro Dance & Eurobeat from the 80s & 90s.
-
-Mixed live with a customized version of MixPerfect Player, each transition beat-matched, harmonically aligned, and flowing nonstop — a perfect demonstration of the player in action.
-
----
-
-## Demo video's
-
-See how smoothly the player mixes songs in real time on the MixPerfect Player YouTube channel: [MixPerfect Player YouTube channel](https://www.youtube.com/@mixperfectplayer).
+1. **Install & open** MixPerfect Player.
+2. Set your **music folder** in *Settings* and import files.
+3. Add **mix markers** in the Database (intro & break).
+4. Create a **playlist** and press **Play** — enjoy seamless mixes.
 
 ---
 
-## Documentation
-Full documentation is included in the software (Help Panel) and also available on the MixPerfect Player website: [https://mixperfectplayer.nl/documentation.html](https://mixperfectplayer.nl/documentation.html)
+## ⬇ Download
+
+| Platform | Requirements | Download |
+| :--- | :--- | :--- |
+| 🪟 **Windows** | Windows 7 or higher (64-bit) | [mixperfectplayer-windows.zip](https://github.com/martmix/MixPerfect-Player/releases/latest) |
+| 🐧 **Linux** | 64-bit with GTK desktop environment | [mixperfectplayer-linux.zip](https://github.com/martmix/MixPerfect-Player/releases/latest) |
+
+> **Portable app.** Extract the ZIP to any folder and run the executable. No installation wizard and no administrator rights required.
+
+> ⚠️ **Antivirus warning?** Some antivirus tools give a false positive. The app is safe. You can verify the file with [VirusTotal](https://www.virustotal.com/).
+
+> 🐧 **Linux:** If the app does not start, run it from a terminal to see which dependency is missing.
+
+### Minimum system requirements
+
+| | Windows | Linux |
+| :--- | :--- | :--- |
+| OS | Windows 7 or higher (64-bit) | 64-bit Linux with GTK desktop (XFCE, GNOME, Cinnamon, MATE, Cosmic or similar) |
+| CPU | 1 GHz | 1 GHz |
+| RAM | 512 MB | 512 MB |
+| Audio | Standard sound card | PulseAudio or ALSA compatible |
+| Display | 1024 × 768 or higher | 1024 × 768 or higher |
+
+### Upgrade
+
+Open MixPerfect Player and go to the **Upgrade** panel. If a new version is available, an **Upgrade** button appears. Click it, restart when prompted, and your playlists, database and settings are preserved. The app checks for updates automatically.
 
 ---
 
-## Quick Reference
+## 🎛️ Core features
 
-<img src="https://mixperfectplayer.nl/v4-mixperfect-player-database-add-song.png" alt="MixPerfect Player - Add a song to database - screenshot" width="920" height="754">
+### Transitions
+- Beat matching with minimal pitch artifacts.
+- Include or exclude **beats, basslines, vocals and melodies** in transitions for smooth, harmonious mixes.
+- **Intro & break markers** (32-beat default), **loops** and **beat-correction markers** for older recordings.
+- *Beat Sync Test* to check and perfect your markers.
 
-### Database:
-* Add, edit, or delete records; sort and search by artist, title, BPM, year, label, or country.
-* Waveform editor with zoom, cursor, and scale for precise marker placement.
-* Intro, break, and loop markers with keyboard shortcuts; Beat Sync Test for validation.
+### Playlists & Library
+- Random playlists, custom playlists and **infinite mode** (great for web radio).
+- Up to **999 tracks** per playlist; save or export playlists and mixes to audio files.
+- **Files panel** shows the BPM of each track to help build smooth tempo progressions.
+- **Duplicate detection** prevents adding the same track twice.
 
-### Files:
-* Import folders (including subfolders), preview tracks, and add favorites to the database.
-* BPM display for each track helps when building smooth playlists.
-* Duplicate detection to prevent adding the same track twice.
+### Workflow
+- Built-in **documentation** and **keyboard shortcuts** for fast editing.
+- **Automatic update checker** and simple upgrade workflow.
+- Export mixes to MP3, WAV, FLAC, MP4 and more.
+- Supports **all common sample rates** (44.1 kHz, 48 kHz, 96 kHz and higher).
 
-### Player & Settings:
-* Set directories, GUI theme, playlist length, song shortening rules, and repetition settings.
-* Speed controls: set BPM of the first song, BPM order, and maximum BPM distance (controls pitch adjustments).
-* Player controls, dynamic amplitude, export to multiple audio formats, keyboard shortcuts, and the ability to replace tracks in the playlist.
-
-
----
-
-## Credits
-
-MixPerfect Player is freeware and may only be distributed free of charge and in its original, unmodified form. Commercial sale or bundling with paid products is not permitted. Use of this software is entirely at your own risk. The developer accepts no liability for any damage or data loss resulting from the use of this application.
-
-**Programmed by:** Martin Verlaan, copyright (c) 2024-2025 the Netherlands.
-* Used programming language: PureBasic, copyright (c) 2024 Fantaisie Software, France.
-* Used icons: copyright (c) [icons8.com](https://icons8.com).
-* Used font: Bebas-Regular, copyright (c) Ryoichi Tsnunekawa, Japan.
-* Used audio library: BASS, copyright (c) Un4seen Developments Ltd, UK.
-* Used BASS Add-ons:
-    * BASSmix, (c) Un4seen Developments Ltd, UK.
-    * BASSOPUS, (c) Un4seen Developments Ltd, UK.
-    * BASSFLAC, (c) Un4seen Developments Ltd, UK.
-    * BASSenc, (c) Un4seen Developments Ltd, UK.
-    * BASSenc_FLAC, (c) Un4seen Developments Ltd, UK.
-    * BASSenc_MP3, (c) Un4seen Developments Ltd, UK.
-    * BASSenc_OGG, (c) Un4seen Developments Ltd, UK.
-    * BASSenc_OPUS, (c) Un4seen Developments Ltd, UK.
-    * BASS_AAC, (c) Sebastian Andersson (contributions by M. Bakker, Nero AG).
-    * BASS_FX, (c) Arthur Aminov, Israel.
-    * TAGS, (c) Wraith (contributions by Ian Luck, Dylan Fitterer, Chris Troesken).
-
-Thanks to: PureBasic forum members Wilbert (for the waveform assembler procedure) and ChrisRfr (for the objecttheme library).
+### Supported audio formats
+`mp1` · `mp2` · `mp3` · `ogg` · `wav` · `aiff` · `aac` · `adts` · `m4a` · `mp4` · `flac` · `opus` · `wma`
 
 ---
 
-## Website & License
+## 📖 Documentation & quick reference
 
-**MixPerfect Player Website:** [https://www.mixperfectplayer.nl](https://www.mixperfectplayer.nl)
+Full step-by-step instructions are built into the app (**Help panel**) and available online: **[mixperfectplayer.nl/documentation.html](https://mixperfectplayer.nl/documentation.html)**
 
-**License**
-MixPerfect Player is licensed under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Public License:**
-[https://github.com/martmix/MixPerfect-Player/blob/main/LICENSE](https://github.com/martmix/MixPerfect-Player/blob/main/LICENSE)
+<img src="assets/screenshots/database-add-song.png" alt="Editing a song in the MixPerfect Player database" width="860">
+
+### 🗄️ Database
+- Add, edit or delete records; sort and search by artist, title, BPM, year, label or country.
+- **Waveform editor** with zoom, cursor and waveform scale for precise marker placement.
+- **Intro & break markers** (32-beat default), **loop markers**, **skip markers** and **beat markers**.
+- **Beat Sync Test** to validate your markers before saving.
+
+### 📁 Files
+- Import folders (including subfolders) of your music directory, preview tracks and add favorites to the database.
+- BPM view helps you build initial playlists from similar-tempo tracks.
+- Duplicate detection — avoid adding the same track twice.
+
+### ⚙️ Settings & Player
+- Set directories, GUI theme, playlist length, song shortening rules and repetition settings.
+- **Speed controls:** BPM of the first song, BPM order and maximum BPM distance (controls pitch adjustments).
+- Player controls, dynamic amplitude, export to multiple audio formats and replace tracks in the playlist.
+
+### ⌨️ Keyboard shortcuts
+
+| Shortcut | Action |
+| :--- | :--- |
+| `ALT + P` | Play / pause |
+| `ALT + R` | Create a random playlist |
+| `ALT + C` | Create a custom playlist |
+| `ALT + S` | Save the current playlist |
+| `ALT + L` | Load a playlist |
+| `ALT + E` | Export the current playlist to an MP3 file |
+| `ALT + O` | Edit the selected song (song info and mix markers) |
+| `ALT + A` | Replace song with a random alternative song |
+
+**Marker shortcuts (in the waveform editor):** `I` / `SHIFT + I` intro begin/end · `P` intro prestart · `B` / `SHIFT + B` break begin/end · `L` / `SHIFT + L` loop begin/end · `M` break mute · `C` break continue · `S` / `SHIFT + S` skip begin/end
+
+---
+
+## 📻 MixPerfect Radio
+
+<div align="center">
+<img src="assets/screenshots/mixperfect-radio-logo.png" alt="MixPerfect Radio" width="240">
+</div>
+
+[MixPerfect Radio](https://mixperfectradio.nl/) mixes 24/7 Italo Disco, Euro Dance & Eurobeat from the 80s & 90s. It plays live with a customized version of MixPerfect Player: every transition is beat-matched, harmonically aligned and flows nonstop — a perfect demonstration of the player in action.
+
+[▶ Listen live](https://mixperfectradio.nl/)
+
+---
+
+## 🎬 Demo videos
+
+See how smoothly the player mixes songs in real time from a randomly created playlist. More videos on the [MixPerfect Player YouTube channel](https://www.youtube.com/@mixperfectplayer).
+
+---
+
+## ❓ FAQ
+
+<details>
+<summary><b>Which operating systems are supported?</b></summary>
+<br>Windows (64-bit) and Linux (64-bit) with a GTK desktop environment.
+</details>
+
+<details>
+<summary><b>Do I need to install anything?</b></summary>
+<br>No. MixPerfect Player is portable — extract the ZIP to a folder of your choice and run the executable.
+</details>
+
+<details>
+<summary><b>Why does my antivirus give a warning?</b></summary>
+<br>It is a false positive. The app is safe. You can verify the file with VirusTotal.
+</details>
+
+<details>
+<summary><b>Can I export mixes to other formats besides MP3?</b></summary>
+<br>Yes. MixPerfect Player can export to MP3, WAV, FLAC, MP4 and more.
+</details>
+
+<details>
+<summary><b>Does it support high sample rates?</b></summary>
+<br>Yes. It supports all common sample rates, including 44.1 kHz, 48 kHz and 96 kHz.
+</details>
+
+<details>
+<summary><b>Is there an online manual or tutorial?</b></summary>
+<br>Yes. The full documentation is available at <a href="https://mixperfectplayer.nl/documentation.html">mixperfectplayer.nl/documentation.html</a> and inside the app.
+</details>
+
+---
+
+## 🙌 Credits
+
+**Programmed by:** Martin Verlaan, © 2024–2026, The Netherlands.
+
+- **Language:** [PureBasic](https://www.purebasic.com/), © Fantaisie Software, France.
+- **Icons:** [icons8.com](https://icons8.com).
+- **Font:** Bebas-Regular, © Ryoichi Tsunekawa, Japan.
+- **Audio library:** [BASS](https://www.un4seen.com/), © Un4seen Developments Ltd, UK.
+- **BASS add-ons:** BASSmix, BASSOPUS, BASSFLAC, BASSenc, BASSenc_FLAC, BASSenc_MP3, BASSenc_OGG, BASSenc_OPUS (© Un4seen Developments Ltd, UK); BASS_AAC (© Sebastian Andersson, contributions by M. Bakker, Nero AG); BASS_FX (© Arthur Aminov, Israel); TAGS (© Wraith, contributions by Ian Luck, Dylan Fitterer, Chris Troesken).
+- **Thanks to:** PureBasic forum members **Wilbert** (waveform assembler procedure) and **ChrisRfr** (ObjectTheme library).
+
+---
+
+## 📄 License
+
+MixPerfect Player is **freeware** and may only be distributed free of charge and in its original, unmodified form. Commercial sale or bundling with paid products is not permitted. Use of this software is entirely at your own risk. The developer accepts no liability for any damage or data loss from the use of this application.
+
+The project is licensed under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Public License**:
+
+[![CC BY-NC-SA 4.0](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey)](https://github.com/martmix/MixPerfect-Player/blob/main/LICENSE)
+
+See the full license in [LICENSE](https://github.com/martmix/MixPerfect-Player/blob/main/LICENSE).
+
+---
+
+<div align="center">
+
+**Website:** [mixperfectplayer.nl](https://mixperfectplayer.nl) · **Bugs & ideas:** [GitHub Issues](https://github.com/martmix/MixPerfect-Player/issues)
+
+Made with ♥ for DJs and music lovers.
+
+</div>
