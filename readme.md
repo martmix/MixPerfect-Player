@@ -100,7 +100,7 @@ Open MixPerfect Player and go to the **Upgrade** panel. If a new version is avai
 
 Full step-by-step instructions are built into the app (**Help panel**) and available online: **[mixperfectplayer.nl/documentation.html](https://mixperfectplayer.nl/documentation.html)**
 
-<img src="assets/screenshots/database-add-song.png" alt="Editing a song in the MixPerfect Player database" width="860">
+<img src="https://github.com/martmix/MixPerfect-Player/blob/main/assets/sreenshots/database-add-song.png" alt="Editing a song in the MixPerfect Player database" width="860">
 
 ### 🗄️ Database
 - Add, edit or delete records; sort and search by artist, title, BPM, year, label or country.
@@ -138,7 +138,7 @@ Full step-by-step instructions are built into the app (**Help panel**) and avail
 ## 📻 MixPerfect Radio
 
 <div align="center">
-<img src="assets/screenshots/mixperfect-radio-logo.png" alt="MixPerfect Radio" width="240">
+<img src="https://github.com/martmix/MixPerfect-Player/blob/main/assets/sreenshots/mixperfect-radio-logo.png" alt="MixPerfect Radio" width="240">
 </div>
 
 [MixPerfect Radio](https://mixperfectradio.nl/) mixes 24/7 Italo Disco, Euro Dance & Eurobeat from the 80s & 90s. It plays live with a customized version of MixPerfect Player: every transition is beat-matched, harmonically aligned and flows nonstop — a perfect demonstration of the player in action.
