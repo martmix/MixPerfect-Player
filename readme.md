@@ -90,7 +90,6 @@ You're free to modify and extend the software within the terms of this license, 
 
 ### Workflow
 - Built-in **documentation** and **keyboard shortcuts** for fast editing.
-- **Automatic update checker** and simple upgrade workflow.
 - Export mixes to MP3, WAV, FLAC, MP4 and more.
 - Supports **all common sample rates** (44.1 kHz, 48 kHz, 96 kHz and higher).
 
