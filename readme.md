@@ -46,9 +46,9 @@ Manual markers + smart engine = precise transitions that respect the musical str
 | Platform | Requirements | Download |
 | :--- | :--- | :--- |
 | 🪟 **Windows** | Windows 7 or higher (64-bit) | [mixperfectplayer-windows.zip](https://github.com/martmix/MixPerfect-Player/releases/latest) |
-| 🐧 **Linux** | 64-bit with GTK desktop environment | [mixperfectplayer-linux.zip](https://github.com/martmix/MixPerfect-Player/releases/latest) |
+| 🐧 **Linux** | 64-bit with GTK desktop environment | [mixperfectplayer-linux.tar.xz](https://github.com/martmix/MixPerfect-Player/releases/latest) |
 
-> **Portable app.** Extract the ZIP to any folder and run the executable. No installation wizard and no administrator rights required.
+> **Portable app.** Extract the downloaded file to any folder and run the executable. No installation wizard and no administrator rights required.
 
 > ⚠️ **Antivirus warning?** Some antivirus tools give a false positive. The app is safe. You can verify the file with [VirusTotal](https://www.virustotal.com/).
 
