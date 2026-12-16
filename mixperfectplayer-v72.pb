@@ -5,8 +5,8 @@
 ;*                                                                                                *
 ;* Enable these compiler options:                                                                 *
 ;* - create threadsafe executable                                                                 *
-;* - create temporary executable in source directory         
-;* - optional: enable Wayland support (for Linux)
+;* - create temporary executable in source directory                                              *
+;* - optional: enable Wayland support (for Linux)                                                 *
 ;**************************************************************************************************
 
 ;****** New in this version (v7.2): ******
@@ -6837,8 +6837,9 @@ Procedure.i HandleSleeveDrop()
     ; On Windows PureBasic passes the dropped data itself.
     Select EventDropType()
       Case #PB_Drop_Files
-        If EventDropFiles() > 0
-          Path = EventDropFile(0)
+        Path = EventDropFiles()
+        If Path <> ""
+          Path = StringField(Path, 1, Chr(10))
         EndIf
       Case #PB_Drop_Image
         ; The browser sends the image itself.
@@ -15011,8 +15012,8 @@ DataSection
   Data.s ""  
 EndDataSection
 ; IDE Options = PureBasic 6.21 (Linux - x64)
-; CursorPosition = 9205
-; FirstLine = 9186
+; CursorPosition = 6854
+; FirstLine = 6836
 ; Folding = ---------------------------------------------------------------
 ; Optimizer
 ; EnableAsm
@@ -15022,6 +15023,5 @@ EndDataSection
 ; DPIAware
 ; Executable = mixperfect
 ; DisableDebugger
-; CommandLine = youtube
 ; CompileSourceDirectory
 ; Compiler = PureBasic 6.21 (Linux - x64)
