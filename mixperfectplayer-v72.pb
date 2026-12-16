@@ -11,8 +11,9 @@
 
 ;****** New in this version (v7.2): ******
 ;Loading a song in the database is now much faster. 
-;The filter lists in the Settings window (Countries, Genres, Years, Record labels
-;and Artists) are now read straight from the database, in one pass. 
+;Upgrade panel has been removed  
+;The filter lists in the Settings window (Countries, Genres, Years, Record labels and Artists) are now read straight from the database, in one pass. 
+
 
 ;****** New in version (v7.0): ******
 ;The hidden startup window has been removed. The main window now opens directly
