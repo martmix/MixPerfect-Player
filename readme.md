@@ -64,11 +64,7 @@ Manual markers + smart engine = precise transitions that respect the musical str
 | RAM | 512 MB | 512 MB |
 | Audio | Standard sound card | PulseAudio or ALSA compatible |
 | Display | 1024 × 768 or higher | 1024 × 768 or higher |
-
-### Upgrade
-
-Open MixPerfect Player and go to the **Upgrade** panel. If a new version is available, an **Upgrade** button appears. Click it, restart when prompted, and your playlists, database and settings are preserved. The app checks for updates automatically.
-
+ 
 ---
 
 ## 🎛️ Core features
@@ -149,7 +145,7 @@ Full step-by-step instructions are built into the app (**Help panel**)
 
 ## 🎬 Demo videos
 
-See how smoothly the player mixes songs in real time from a randomly created playlist. More videos on the [MixPerfect Player YouTube channel](https://www.youtube.com/@mixperfectplayer).
+See how smoothly the player mixes songs in real time from a randomly created playlist. More videos on the [MixPerfect Player YouTube channel](https://www.youtube.com/@mixperfectradio).
 
 ---
 
