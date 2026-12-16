@@ -12,8 +12,7 @@ Mix your tracks with precision using manually set markers, beat matching and fle
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-2d3436)](#-download)
 [![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-00b894)](https://github.com/martmix/MixPerfect-Player/blob/main/LICENSE)
 [![Made with PureBasic](https://img.shields.io/badge/made%20with-PureBasic-f39c12)](https://www.purebasic.com/)
-
-[**⬇ Download**](https://github.com/martmix/MixPerfect-Player/releases/latest) · [**📖 Documentation**](https://mixperfectplayer.nl/documentation.html) · [**▶ Demo videos**](https://www.youtube.com/@mixperfectplayer) · [**📻 MixPerfect Radio**](https://mixperfectradio.nl/)
+ 
 
 <img src="https://github.com/martmix/MixPerfect-Player/blob/main/assets/sreenshots/mixperfectplayer7.webp" alt="MixPerfect Player screenshot" width="920">
 
