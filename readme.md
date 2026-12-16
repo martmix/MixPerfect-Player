@@ -43,15 +43,10 @@ Manual markers + smart engine = precise transitions that respect the musical str
 
 ## 💻 Source Code & Customization
 
-MixPerfect Player is developed in [PureBasic](https://www.purebasic.com/), and the complete source code is available on GitHub under the [CC BY-NC-SA 4.0 license](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+MixPerfect Player is developed in [PureBasic](https://www.purebasic.com/), and the [complete source](https://github.com/martmix/MixPerfect-Player) is available on GitHub under the [CC BY-NC-SA 4.0 license](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
-Want to take automation further? You're free to modify and extend the software within the terms of this license, for example by adding an AI module for automatically detecting beats and creating mix points.
+You're free to modify and extend the software within the terms of this license, for example by adding an AI module for automatically detecting beats and creating mix points.
  
-
-**You prepare the tracks. MixPerfect Player does the mixing. You decide what comes next.**
-
-[📂 Browse the source code](https://github.com/martmix/MixPerfect-Player)
-
 ---
 
 ## ⬇ Download
