@@ -41,7 +41,7 @@ Manual markers + smart engine = precise transitions that respect the musical str
 
 ---
  
-### Technical Notes and Opportunities for Future Improvements
+### 🔧 Technical notes and opportunities for future improvements
 
 Some aspects of the database design reflect the project's original development as a personal tool:
 
