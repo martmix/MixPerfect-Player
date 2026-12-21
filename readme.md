@@ -147,14 +147,7 @@ See how smoothly the player mixes songs in real time from a randomly created pla
 It generates one continuous, beatmatched DJ mix in real time — no pre-recorded sets, playlists, advertising or talking. Every transition is calculated automatically by a dedicated mixing engine running on Linux.
 
 The music database contains over 11,000 tracks, covering Italo Disco, Italo Dance, Euro Disco, Eurodance, Eurobeat, Italo House, Hi-NRG, Spacesynth and related genres, from the 80s and 90s classics to modern productions.
-
-Key features of the radio system:
-- Manually defined mix markers and beat information for every track.
-- Real-time beatmatching and harmonic transitions.
-- Intelligent track selection based on BPM and musical elements.
-- Randomly scheduled special shows based on genres, periods, countries, artists and labels.
-- Continuous playback without fixed schedules or repeating DJ sets.
-
+ 
 MixPerfect Radio demonstrates how MixPerfect Player can be extended into a fully automated, professional-style radio mixing system.
 
 [▶ Listen live](https://mixperfectradio.nl/) · [How it works](https://mixperfectradio.nl/how-it-works/) · [Browse the music database](https://mixperfectradio.nl/database/)
