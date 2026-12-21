@@ -40,22 +40,16 @@ Manual markers + smart engine = precise transitions that respect the musical str
 4. Create a **playlist** and press **Play** — enjoy seamless mixes.
 
 ---
+ 
+### Technical Notes and Opportunities for Future Improvements
 
-## 💻 Source Code & Customization
+Some aspects of the database design reflect the project's original development as a personal tool:
 
-MixPerfect Player is developed in [PureBasic](https://www.purebasic.com/), and the [complete source](https://github.com/martmix/MixPerfect-Player) is available under the [CC BY-NC-SA 4.0 license](https://creativecommons.org/licenses/by-nc-sa/4.0/).
-
-You're free to modify and extend the software within the terms of this license, for example by adding an (AI) module for automatically detecting beats and creating mix points.
-
-### Technical Notes
-
-Some database design choices date back to the project's early days:
-
-- **Time values:** Stored as strings rather than floats, due to the lack of a waveform editor for precise marker placement at the time. Values are converted between strings and floats when needed.
-- **Genre tags:** Multiple tags are stored in a single field. A separate relational table with a many-to-many relationship would be a cleaner solution.
-
-These choices reflect the project's evolution and offer opportunities for future improvements.
-
+- **AI beat detection:** Adding an AI module for automatically detecting beats and creating mix points.
+- **Time values:** Marker positions are stored as strings (mm:ss.ffff), while beat positions use decimal seconds. Values are converted between formats when needed.
+- **Markers and beats:** The current database uses a fixed structure for intro, break, loop and skip markers, with a fixed 32-beat grid. A more flexible relational structure could support multiple markers and variable beat patterns.
+- **Genre tags and beat lists:** Multiple genres, intro beats and break beats are stored as text in single database fields. Separate relational tables would provide a cleaner and more flexible structure.
+  
 ---
 
 ## ⬇ Download
