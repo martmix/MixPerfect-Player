@@ -150,7 +150,7 @@ See how smoothly the player mixes songs in real time from a randomly created pla
 ## 🔧 Technical Notes and Opportunities for Future Improvements
 
 Some aspects of the database design reflect the project's original development as a personal tool:
-
+- **Development:** MixPerfect Player was developed manually. AI was only used to assist with implementing some of the latest improvements, as documented in the remarks at the top of the source code.
 - **AI beat detection:** Adding an AI module for automatically detecting beats and creating mix points.
 - **Time values:** Marker positions are stored as strings (mm:ss.ffff), while beat positions use decimal seconds. Values are converted between formats when needed.
 - **Markers and beats:** The current database uses a fixed structure for intro, break, loop and skip markers, with a fixed 32-beat grid. A more flexible relational structure could support multiple markers and variable beat patterns.
