@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="assets/app-icon.png" alt="MixPerfect Player icon" width="96" height="96">
@@ -12,7 +13,6 @@ Mix your tracks with precision using manually set markers, beat matching and fle
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-2d3436)](#-download)
 [![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-00b894)](https://github.com/martmix/MixPerfect-Player/blob/main/LICENSE)
 [![Made with PureBasic](https://img.shields.io/badge/made%20with-PureBasic-f39c12)](https://www.purebasic.com/)
- 
 
 <img src="https://github.com/martmix/MixPerfect-Player/blob/main/assets/sreenshots/mixperfectplayer7.webp" alt="MixPerfect Player screenshot" width="920">
 
@@ -32,52 +32,7 @@ Manual markers + smart engine = precise transitions that respect the musical str
 
 ---
 
-## 🚀 Get started in 4 steps
-
-1. **Install & open** MixPerfect Player.
-2. Set your **music folder** in *Settings* and import files.
-3. Add **mix markers** in the Database (intro & break).
-4. Create a **playlist** and press **Play** — enjoy seamless mixes.
-
----
- 
-## 🔧 Technical notes and opportunities for future improvements
-
-Some aspects of the database design reflect the project's original development as a personal tool:
-
-- **AI beat detection:** Adding an AI module for automatically detecting beats and creating mix points.
-- **Time values:** Marker positions are stored as strings (mm:ss.ffff), while beat positions use decimal seconds. Values are converted between formats when needed.
-- **Markers and beats:** The current database uses a fixed structure for intro, break, loop and skip markers, with a fixed 32-beat grid. A more flexible relational structure could support multiple markers and variable beat patterns.
-- **Genre tags and beat lists:** Multiple genres, intro beats and break beats are stored as text in single database fields. Separate relational tables would provide a cleaner and more flexible structure.
-  
----
-
-## ⬇ Download
-
-| Platform | Requirements | Download |
-| :--- | :--- | :--- |
-| 🪟 **Windows** | Windows 7 or higher (64-bit) | [mixperfectplayer-windows.zip](https://github.com/martmix/MixPerfect-Player/releases/latest) |
-| 🐧 **Linux** | 64-bit with GTK desktop environment | [mixperfectplayer-linux.tar.xz](https://github.com/martmix/MixPerfect-Player/releases/latest) |
-
-> **Portable app.** Extract the downloaded file to any folder and run the executable. No installation wizard and no administrator rights required.
-
-> ⚠️ **Antivirus warning?** Some antivirus tools give a false positive. The app is safe. You can verify the file with [VirusTotal](https://www.virustotal.com/).
-
-> 🐧 **Linux:** If the app does not start, run it from a terminal to see which dependency is missing.
-
-### Minimum system requirements
-
-| | Windows | Linux |
-| :--- | :--- | :--- |
-| OS | Windows 7 or higher (64-bit) | 64-bit Linux with GTK desktop (XFCE, GNOME, Cinnamon, MATE, Cosmic or similar) |
-| CPU | 1 GHz | 1 GHz |
-| RAM | 512 MB | 512 MB |
-| Audio | Standard sound card | PulseAudio or ALSA compatible |
-| Display | 1024 × 768 or higher | 1024 × 768 or higher |
- 
----
-
-## 🎛️ Core features
+## 🎛️ Core Features
 
 ### Transitions
 - Beat matching with minimal pitch artifacts.
@@ -101,9 +56,43 @@ Some aspects of the database design reflect the project's original development a
 
 ---
 
-## 📖 Documentation & quick reference
+## 🚀 Get Started in 4 Steps
 
-Full step-by-step instructions are built into the app (**Help panel**)
+1. **Install & open** MixPerfect Player.
+2. Set your **music folder** in *Settings* and import files.
+3. Add **mix markers** in the Database (intro & break).
+4. Create a **playlist** and press **Play** — enjoy seamless mixes.
+
+---
+
+## ⬇️ Download
+
+| Platform | Requirements | Download |
+| :--- | :--- | :--- |
+| 🪟 **Windows** | Windows 7 or higher (64-bit) | [mixperfectplayer-windows.zip](https://github.com/martmix/MixPerfect-Player/releases/latest) |
+| 🐧 **Linux** | 64-bit with GTK desktop environment | [mixperfectplayer-linux.tar.xz](https://github.com/martmix/MixPerfect-Player/releases/latest) |
+
+> **Portable app.** Extract the downloaded file to any folder and run the executable. No installation wizard and no administrator rights required.
+
+> ⚠️ **Antivirus warning?** Some antivirus tools give a false positive. You can verify the file with [VirusTotal](https://www.virustotal.com/).
+
+> 🐧 **Linux:** If the app does not start, run it from a terminal to see which dependency is missing.
+
+### Minimum System Requirements
+
+| | Windows | Linux |
+| :--- | :--- | :--- |
+| OS | Windows 7 or higher (64-bit) | 64-bit Linux with GTK desktop (XFCE, GNOME, Cinnamon, MATE, Cosmic or similar) |
+| CPU | 1 GHz | 1 GHz |
+| RAM | 512 MB | 512 MB |
+| Audio | Standard sound card | PulseAudio or ALSA compatible |
+| Display | 1024 × 768 or higher | 1024 × 768 or higher |
+
+---
+
+## 📖 Documentation & Quick Reference
+
+Full step-by-step instructions are built into the app (**Help panel**).
 
 <img src="https://github.com/martmix/MixPerfect-Player/blob/main/assets/sreenshots/database-add-song.png" alt="Editing a song in the MixPerfect Player database" width="860">
 
@@ -123,7 +112,7 @@ Full step-by-step instructions are built into the app (**Help panel**)
 - **Speed controls:** BPM of the first song, BPM order and maximum BPM distance (controls pitch adjustments).
 - Player controls, dynamic amplitude, export to multiple audio formats and replace tracks in the playlist.
 
-### ⌨️ Keyboard shortcuts
+### ⌨️ Keyboard Shortcuts
 
 | Shortcut | Action |
 | :--- | :--- |
@@ -140,6 +129,12 @@ Full step-by-step instructions are built into the app (**Help panel**)
 
 ---
 
+## 🎬 Demo Videos
+
+See how smoothly the player mixes songs in real time from a randomly created playlist. More videos on the [MixPerfect Player YouTube channel](https://www.youtube.com/@mixperfectradio).
+
+---
+
 ## 📻 MixPerfect Radio
 
 <div align="center">
@@ -152,9 +147,14 @@ Full step-by-step instructions are built into the app (**Help panel**)
 
 ---
 
-## 🎬 Demo videos
+## 🔧 Technical Notes and Opportunities for Future Improvements
 
-See how smoothly the player mixes songs in real time from a randomly created playlist. More videos on the [MixPerfect Player YouTube channel](https://www.youtube.com/@mixperfectradio).
+Some aspects of the database design reflect the project's original development as a personal tool:
+
+- **AI beat detection:** Adding an AI module for automatically detecting beats and creating mix points.
+- **Time values:** Marker positions are stored as strings (mm:ss.ffff), while beat positions use decimal seconds. Values are converted between formats when needed.
+- **Markers and beats:** The current database uses a fixed structure for intro, break, loop and skip markers, with a fixed 32-beat grid. A more flexible relational structure could support multiple markers and variable beat patterns.
+- **Genre tags and beat lists:** Multiple genres, intro beats and break beats are stored as text in single database fields. Separate relational tables would provide a cleaner and more flexible structure.
 
 ---
 
@@ -172,7 +172,7 @@ See how smoothly the player mixes songs in real time from a randomly created pla
 
 <details>
 <summary><b>Why does my antivirus give a warning?</b></summary>
-<br>It is a false positive. The app is safe. You can verify the file with VirusTotal.
+<br>Some antivirus tools may give a false positive. You can verify the file with VirusTotal.
 </details>
 
 <details>
