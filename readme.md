@@ -46,7 +46,16 @@ Manual markers + smart engine = precise transitions that respect the musical str
 MixPerfect Player is developed in [PureBasic](https://www.purebasic.com/), and the [complete source](https://github.com/martmix/MixPerfect-Player) is available under the [CC BY-NC-SA 4.0 license](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 You're free to modify and extend the software within the terms of this license, for example by adding an (AI) module for automatically detecting beats and creating mix points.
- 
+
+### Technical Notes
+
+Some database design choices date back to the project's early days:
+
+- **Time values:** Stored as strings rather than floats, due to the lack of a waveform editor for precise marker placement at the time. Values are converted between strings and floats when needed.
+- **Genre tags:** Multiple tags are stored in a single field. A separate relational table with a many-to-many relationship would be a cleaner solution.
+
+These choices reflect the project's evolution and offer opportunities for future improvements.
+
 ---
 
 ## ⬇ Download
