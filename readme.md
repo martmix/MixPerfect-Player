@@ -90,20 +90,22 @@ Manual markers + smart engine = precise transitions that respect the musical str
 
 ---
 
+ 
+
 ## 📖 Documentation & Quick Reference
 
-Full step-by-step instructions are built into the app (**Help panel**).
+Watch the YouTube tutorial below for full step-by-step instructions. Full documentation is also available directly in the app (**Help panel**).
 
 [![MixPerfect Radio](https://img.youtube.com/vi/y5XX_Jb3354/maxresdefault.jpg)](https://www.youtube.com/watch?v=y5XX_Jb3354)
-
-<img src="https://github.com/martmix/MixPerfect-Player/blob/main/assets/sreenshots/database-add-song.png" alt="Editing a song in the MixPerfect Player database" width="860">
-
+ 
 ### 🗄️ Database
 - Add, edit or delete records; sort and search by artist, title, BPM, year, label or country.
 - **Waveform editor** with zoom, cursor and waveform scale for precise marker placement.
 - **Intro & break markers** (32-beat default), **loop markers**, **skip markers** and **beat markers**.
 - **Beat Sync Test** to validate your markers before saving.
 
+<img src="https://github.com/martmix/MixPerfect-Player/blob/main/assets/sreenshots/database-add-song.png" alt="Editing a song in the MixPerfect Player database" width="860">
+ 
 ### 📁 Files
 - Import folders (including subfolders) of your music directory, preview tracks and add favorites to the database.
 - BPM view helps you build initial playlists from similar-tempo tracks.
