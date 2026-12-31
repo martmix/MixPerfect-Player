@@ -94,6 +94,8 @@ Manual markers + smart engine = precise transitions that respect the musical str
 
 Full step-by-step instructions are built into the app (**Help panel**).
 
+[![MixPerfect Radio](https://img.youtube.com/vi/y5XX_Jb3354/maxresdefault.jpg)](https://www.youtube.com/watch?v=y5XX_Jb3354)
+
 <img src="https://github.com/martmix/MixPerfect-Player/blob/main/assets/sreenshots/database-add-song.png" alt="Editing a song in the MixPerfect Player database" width="860">
 
 ### 🗄️ Database
