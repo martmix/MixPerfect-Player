@@ -9,6 +9,8 @@
 
 Mix your tracks with precision using manually set markers, beat matching and flexible transition rules — while you keep full creative control.
 
+Originally developed as a personal DJ tool to meet my own mixing needs.
+
 [![Latest release](https://img.shields.io/github/v/release/martmix/MixPerfect-Player?label=latest%20release&color=6c5ce7)](https://github.com/martmix/MixPerfect-Player/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-2d3436)](#-download)
 [![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-00b894)](https://github.com/martmix/MixPerfect-Player/blob/main/LICENSE)
@@ -20,19 +22,19 @@ Mix your tracks with precision using manually set markers, beat matching and fle
 
 ---
 
-## ✨ Why MixPerfect Player?
+## Why MixPerfect Player?
 
 Manual markers + smart engine = precise transitions that respect the musical structure. The app mixes tracks without large pitch shifts and gives you fine-grained control to shape every transition. Ideal for background music, parties and web radio.
 
-- 🎯 **Accurate mix points** — a database of manually set mix markers for every track.
-- 🔁 **Loops and skip markers** — create short, concise mixes and custom song lengths.
-- 🎚️ **Beat matching** — optional gain control and beat filters to avoid clashing elements.
-- 📋 **Flexible playlist rules** — filter by BPM, genre, label, artist, year or country.
-- ♾️ **Infinite mode** — continuous playback, great for web radio.
+- **Accurate mix points** — a database of manually set mix markers for every track.
+- **Loops and skip markers** — create short, concise mixes and custom song lengths.
+- **Beat matching** — optional gain control and beat filters to avoid clashing elements.
+- **Flexible playlist rules** — filter by BPM, genre, label, artist, year or country.
+- **Infinite mode** — continuous playback, great for web radio.
 
 ---
 
-## 🎛️ Core Features
+## Core Features
 
 ### Transitions
 - Beat matching with minimal pitch artifacts.
@@ -56,7 +58,7 @@ Manual markers + smart engine = precise transitions that respect the musical str
 
 ---
 
-## 🚀 Get Started in 4 Steps
+## Get Started in 4 Steps
 
 1. **Install & open** MixPerfect Player.
 2. Set your **music folder** in *Settings* and import files.
@@ -65,18 +67,18 @@ Manual markers + smart engine = precise transitions that respect the musical str
 
 ---
 
-## ⬇️ Download
+## Download
 
 | Platform | Requirements | Download |
 | :--- | :--- | :--- |
-| 🪟 **Windows** | Windows 7 or higher (64-bit) | [mixperfectplayer-windows.zip](https://github.com/martmix/MixPerfect-Player/releases/latest) |
-| 🐧 **Linux** | 64-bit with GTK desktop environment | [mixperfectplayer-linux.tar.xz](https://github.com/martmix/MixPerfect-Player/releases/latest) |
+| **Windows** | Windows 7 or higher (64-bit) | [mixperfectplayer-windows.zip](https://github.com/martmix/MixPerfect-Player/releases/latest) |
+| **Linux** | 64-bit with GTK desktop environment | [mixperfectplayer-linux.tar.xz](https://github.com/martmix/MixPerfect-Player/releases/latest) |
 
 > **Portable app.** Extract the downloaded file to any folder and run the executable. No installation wizard and no administrator rights required.
 
-> ⚠️ **Antivirus warning?** Some antivirus tools give a false positive. You can verify the file with [VirusTotal](https://www.virustotal.com/).
+> **Antivirus warning?** Some antivirus tools give a false positive. You can verify the file with [VirusTotal](https://www.virustotal.com/).
 
-> 🐧 **Linux:** If the app does not start, run it from a terminal to see which dependency is missing.
+> **Linux:** If the app does not start, run it from a terminal to see which dependency is missing.
 
 ### Minimum System Requirements
 
@@ -106,17 +108,17 @@ Watch the YouTube tutorial below for full step-by-step instructions. Full docume
 
 <img src="https://github.com/martmix/MixPerfect-Player/blob/main/assets/sreenshots/database-add-song.png" alt="Editing a song in the MixPerfect Player database" width="860">
  
-### 📁 Files
+### Files
 - Import folders (including subfolders) of your music directory, preview tracks and add favorites to the database.
 - BPM view helps you build initial playlists from similar-tempo tracks.
 - Duplicate detection — avoid adding the same track twice.
 
-### ⚙️ Settings & Player
+### Settings & Player
 - Set directories, GUI theme, playlist length, song shortening rules and repetition settings.
 - **Speed controls:** BPM of the first song, BPM order and maximum BPM distance (controls pitch adjustments).
 - Player controls, dynamic amplitude, export to multiple audio formats and replace tracks in the playlist.
 
-### ⌨️ Keyboard Shortcuts
+### Keyboard Shortcuts
 
 | Shortcut | Action |
 | :--- | :--- |
@@ -133,14 +135,14 @@ Watch the YouTube tutorial below for full step-by-step instructions. Full docume
 
 ---
 
-## 🎬 Demo Videos
+## Demo Videos
 
 See how smoothly the player mixes songs in real time from a randomly created playlist. More videos on the [MixPerfect Player YouTube channel](https://www.youtube.com/@mixperfectradio).
 
 ---
 
 
-## 📻 MixPerfect Radio
+## MixPerfect Radio
 
 <div align="center">
 <img src="https://github.com/martmix/MixPerfect-Player/blob/main/assets/sreenshots/mixperfect-radio-logo.png" alt="MixPerfect Radio" width="240">
@@ -159,7 +161,7 @@ MixPerfect Radio demonstrates how MixPerfect Player can be extended into a fully
 
 ---
 
-## 🔧 Technical Notes and Opportunities for Future Improvements
+## Technical Notes and Opportunities for Future Improvements
 
 Some aspects of the database design reflect the project's original development as a personal tool:
 - **Development:** MixPerfect Player was developed manually. AI was only used to assist with implementing some of the latest improvements, as documented in the remarks at the top of the source code.
@@ -170,7 +172,7 @@ Some aspects of the database design reflect the project's original development a
 
 ---
 
-## ❓ FAQ
+## FAQ
 
 <details>
 <summary><b>Which operating systems are supported?</b></summary>
@@ -204,7 +206,7 @@ Some aspects of the database design reflect the project's original development a
 
 ---
 
-## 🙌 Credits
+## Credits
 
 **Programmed by:** Martin Verlaan, © 2024–2026, The Netherlands.
 
@@ -217,7 +219,7 @@ Some aspects of the database design reflect the project's original development a
 
 ---
 
-## 📄 License
+## License
 
 MixPerfect Player is **freeware** and may only be distributed free of charge and in its original, unmodified form. Commercial sale or bundling with paid products is not permitted. Use of this software is entirely at your own risk. The developer accepts no liability for any damage or data loss from the use of this application.
 
