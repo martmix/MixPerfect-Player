@@ -9,7 +9,7 @@
 
 Mix your tracks with precision using manually set markers, beat matching and flexible transition rules — while you keep full creative control.
 
-Originally developed as a personal DJ tool to meet my own mixing needs.
+<sub>Originally developed as a personal DJ tool to meet my own mixing needs.</sub>
 
 [![Latest release](https://img.shields.io/github/v/release/martmix/MixPerfect-Player?label=latest%20release&color=6c5ce7)](https://github.com/martmix/MixPerfect-Player/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-2d3436)](#-download)
