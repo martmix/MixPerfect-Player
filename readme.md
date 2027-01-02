@@ -92,7 +92,6 @@ Manual markers + smart engine = precise transitions that respect the musical str
 
 ---
 
- 
 
 ## 📖 Documentation & Quick Reference
 
@@ -100,8 +99,7 @@ Watch the YouTube tutorial below for full step-by-step instructions. Full docume
 
 [![MixPerfect Radio](https://img.youtube.com/vi/y5XX_Jb3354/maxresdefault.jpg)](https://www.youtube.com/watch?v=y5XX_Jb3354)
 
-[![MixPerfect Radio – Watch tutorial](https://img.youtube.com/vi/y5XX_Jb3354/maxresdefault.jpg)](https://www.youtube.com/watch?v=y5XX_Jb3354)
- 
+  
 ### 🗄️ Database
 - Add, edit or delete records; sort and search by artist, title, BPM, year, label or country.
 - **Waveform editor** with zoom, cursor and waveform scale for precise marker placement.
